@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot-SudharshanLogisticsApplication<SudarshanLogistics>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.example.sudharshanlogistics.SudharshanLogisticsApplication",
+      "projectName": "SudarshanLogistics",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
